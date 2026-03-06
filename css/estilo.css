@@ -1,0 +1,491 @@
+body {
+	font-family: 'Poppins', sans-serif;
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+html, body{
+    overflow-x: hidden;
+}
+
+.titulo{
+font-size:52px;
+font-weight:700;
+letter-spacing:4px;
+text-transform:uppercase;
+margin:10px 0;
+position:relative;
+}
+
+.titulo a{
+color:white;
+text-decoration:none;
+}
+
+.titulo::after{
+content:"";
+width:120px;
+height:4px;
+background:white;
+display:block;
+margin:10px auto 0;
+border-radius:5px;
+}
+
+.titulo{
+text-align:center;
+background:black;
+color:white;
+padding:20px;
+margin:0;
+font-size:50px;
+letter-spacing:4px;
+}
+
+.titulo a{
+color:white;
+text-decoration:none;
+}
+
+nav{
+	display: flex;
+	justify-content: center;
+	background-color: #333;
+}
+
+nav ul {
+	list-style-type: none;
+	margin: 0;
+	padding: 0;
+	display: flex;
+}
+
+nav ul li {
+	position: relative;
+}
+
+nav ul li a {
+	display: block;
+	padding: 15px 20px;
+	color: white;
+	text-decoration: none;
+}
+
+nav ul li a:hover {
+    background-color: #575757;
+}
+
+.menu-icon {
+	display: none;
+	font-size: 24px;
+	cursor: pointer;
+	position: absolute;
+	top: 15px;
+	right: 20px;
+}
+
+.conteiner {
+	display:flex;
+	flex-wrap:wrap;
+	max-width:1200px;
+	margin:auto;
+	padding:20px;
+}
+.main-conteiner {
+	flex: 70%;
+	padding: 20px;
+	background-color: F1F1F1;
+}
+
+.sidebar {
+	flex: 30%;
+	padding: 20px;
+	background-color: #333;
+	color: white;
+}
+
+footer {
+	background-color:#9E9E9E;
+	color: white;
+	text-align: center;
+	padding: 10px;
+	position: relative;
+	bottom: 0;
+	width: 100%;
+}
+/*SLIDER*/
+.slider {
+	width: 100%;
+	overflow: hidden;
+	position: relative;
+	height: 400px;
+}
+
+.slides {
+	display: flex;
+	width: 100%;
+	transition: transform 0.5s ease-in-out;
+}
+
+.slide {
+	width: 100%;
+	flex-shrink: 0;
+}
+
+.slide img{
+width:100%;
+height:400px;
+object-fit:cover;
+}
+
+.galeria{
+display:flex;
+gap:15px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.galeria img{
+width:200px;
+border-radius:10px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.galeria img:hover{
+transform:scale(1.1);
+}
+
+@media screen and ( max-width: 786px) {
+
+	nav ul {
+		display: none;
+		flex-direction: column;
+		width: 100%;
+		background-color: #333;
+	}
+    
+    nav ul li {
+    	text-align: center;
+    }
+
+    nav ul li a {
+    	padding: 10px;
+    }
+
+    .menu-icon {
+    	display: block;
+    }
+
+	.container{
+		flex-direction: column;
+	}
+	.main-conteiner, .sidebar {
+		flex: 100%;
+	} 
+	nav.responsive ul {
+		display: flex;
+	}
+
+	/* Agregamos estilo responsivo al slider */
+	.slider {
+		height: 200px;
+	}
+
+	.slide img {
+		height: 200px;
+	}
+}
+
+html{
+	scroll-behavior: smooth;
+}
+
+#biografia{
+    padding:40px;
+}
+
+#pasatiempos{
+    padding:40px;
+}
+
+#galeria{
+    padding:40px;
+}
+
+#contacto{
+    padding:40px;
+}
+
+h2{
+    margin-bottom:20px;
+}
+
+section{
+    max-width:1100px;
+    margin:40px auto;
+    padding:20px;
+}
+
+/* bloque de texto comprimido */
+section p{
+    max-width:500px;
+}
+
+/* izquierda */
+#inicio h2,
+#inicio h3,
+#inicio p,
+#mentalidad h2,
+#mentalidad h3,
+#mentalidad p,
+#contacto h2,
+#contacto h3,
+#contacto p{
+    text-align:left;
+}
+
+/* derecha */
+#disciplina h2,
+#disciplina h3,
+#disciplina p,
+#historia h2,
+#historia h3,
+#historia p{
+    text-align:right;
+    margin-left:auto;
+}
+
+section{
+    max-width:1000px;
+    margin:60px auto;
+    padding:20px;
+}
+
+.volver{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#333;
+    color:white;
+    padding:10px 15px;
+    text-decoration:none;
+    border-radius:8px;
+}
+
+#contacto{
+background:black;
+color:white;
+padding:40px 20px;
+}
+
+.inicio-contenido{
+display:flex;
+justify-content:space-between;
+align-items:center;
+gap:40px;
+}
+
+.inicio-texto{
+width:60%;
+}
+
+.inicio-imagen img{
+width:500px;
+border-radius:opx;
+}
+
+.inicio-imagen img{
+width:400px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.3);
+transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.inicio-imagen img:hover{
+transform: scale(1.05);
+box-shadow:0 8px 20px rgba(0,0,0,0.5);
+}
+
+.biografia{
+display:flex;
+align-items:center;
+gap:40px;
+max-width:1100px;
+margin:40px auto;
+}
+
+.bio-texto{
+flex:1;
+text-align:center;
+display:flex;
+flex-direction:column;
+justify-content:center;
+}
+
+.acordeon{
+flex:1;
+display:flex;
+height:300px;
+}
+
+.acordeon img{
+width:0;
+flex-grow:1;
+object-fit:cover;
+opacity:.8;
+transition:.5s;
+}
+
+.acordeon img:hover{
+width:300px;
+opacity:1;
+}
+
+.biografia{
+display:flex;
+align-items:center;
+gap:40px;
+max-width:1100px;
+margin:40px auto;
+}
+
+.bio-texto{
+flex:1;
+}
+
+.acordeon{
+flex:1;
+display:flex;
+height:300px;
+}
+
+.acordeon img{
+width:0;
+flex-grow:1;
+object-fit:cover;
+opacity:.8;
+transition:.5s;
+}
+
+.acordeon img:hover{
+width:300px;
+opacity:1;
+}
+
+.acordeon img{
+border-radius:10px;
+}
+
+.musica{
+display:flex;
+align-items:center;
+gap:40px;
+max-width:1100px;
+margin:40px auto;
+}
+
+.musica-texto{
+flex:1;
+}
+
+.musica-video{
+flex:1;
+text-align:right;
+}
+
+.musica-video iframe{
+border-radius:10px;
+}
+
+.bloque{
+display:flex;
+align-items:center;
+gap:40px;
+}
+
+.texto{
+flex:2;
+}
+
+.imagenes{
+flex:1;
+display:flex;
+flex-direction:column;
+gap:20px;
+}
+
+.imagenes img{
+width:220px;
+border-radius:10px;
+transition:0.3s;
+}
+
+.imagenes img:hover{
+transform:scale(1.1);
+}
+
+/* GALERIA */
+
+#galeria{
+max-width:1000px;
+margin:auto;
+padding:40px 20px;
+text-align:center;
+}
+
+.galeria{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:20px;
+}
+
+.galeria img{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:10px;
+transition:0.3s;
+cursor:pointer;
+}
+
+/* efecto interactivo */
+
+.galeria img:hover{
+transform:scale(1.05);
+box-shadow:0px 10px 25px rgba(0,0,0,0.4);
+}
+
+.galeria video{
+width:100%;
+height:250px;
+object-fit:cover;
+border-radius:10px;
+}
+
+.contacto{
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:40px;
+}
+
+.contacto-texto{
+flex:1;
+}
+
+.contacto-img{
+flex:1;
+text-align:right;
+}
+
+.contacto-img img{
+width:400px;
+border-radius:10px;
+transition:transform 0.3s;
+}
+
+.contacto-img img:hover{
+transform:scale(1.05);
+}

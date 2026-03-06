@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="icon" type="text/css" href="img/icono.png">
+	<title>Conociendome</title>
+	<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+	<title></title>
+	<link rel="stylesheet" type="text/css" href="css/estilo.css">
+</head>
+<body bgcolor="#D6D6D6">
+	<script>
+		document.addEventListener("DOMContentLoaded", function() {
+			const slides=document.querySelector('.slides');
+			if (!slides) return;
+			let index = 0;
+			const totalSlides = document.querySelectorAll('.slide').length;
+			setInterval (() => {
+				index = (index + 1) % totalSlides;
+				slides.style.transform = `translateX(-${index * 100}%)`;
+			}, 3000);S
+		});
+	</script>
+<header>
+    <h1 class="titulo"><a href="#inicio">C O N O C I E N D O M E</a></h1>
+<nav>
+<ul>
+<li><a href="index.html">Inicio</a></li>
+<li><a href="biografia.html">Biografia</a></li>
+<li><a href="pasatiempos.html">Pasatiempos</a></li>
+<li><a href="galeria.html">Galeria y video</a></li>
+<li><a href="contacto.html">Contacto</a></li>
+</ul>
+</nav>
+</header>
+
+<section class="slider">
+    <div class="slides">
+        <div class="slide">
+            <img src="img/banner2.jpg" alt="Slide1">
+        </div>
+        <div class="slide">
+            <img src="img/banner3.jpg" alt="Slide2">
+        </div>
+        <div class="slide">
+            <img src="img/banner.jpg" alt="Slide3">
+        </div>
+    </div>
+</section>
+
+<section id="inicio" class="container">
+
+<div class="inicio-contenido">
+
+<div class="inicio-texto">
+
+<h3>Bienvenida</h3>
+<p>
+Bienvenido a mi página web. Este sitio fue creado para compartir un poco sobre mí, mis intereses y algunas de las actividades que forman parte de mi vida diaria.
+</p>
+
+<h3>Contenido de la página</h3>
+<p>
+Aquí podrás conocer más sobre mi biografía, descubrir algunos de mis pasatiempos, ver imágenes en la galería y encontrar una forma de contactarme.
+</p>
+
+<h3>Objetivo</h3>
+<p>
+El objetivo de esta página es que las personas puedan conocer un poco más sobre quién soy y las cosas que me interesan.
+</p>
+
+</div>
+
+<div class="inicio-imagen">
+<img src="img/imagenyo.png" alt="Foto mia">
+</div>
+
+</div>
+
+</section>
+</script>
+</body>
+     <a href="#inicio" class="volver">⬆ Volver al inicio</a>
+</html>
